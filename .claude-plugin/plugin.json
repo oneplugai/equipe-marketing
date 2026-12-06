@@ -1,0 +1,21 @@
+{
+  "name": "equipe-marketing",
+  "version": "1.0.0",
+  "description": "Ton équipe marketing dans Claude : un QG marketing (offre, clients, voix, preuves, concurrents, chiffres), un chef d'équipe et 9 rôles (marque, marque perso, contenu, offre, pubs Meta, Google Ads, bilan de la semaine, veille, organisation). En français. Claude prépare, tu publies.",
+  "author": {
+    "name": "OnePlugAI",
+    "url": "https://oneplugai.com"
+  },
+  "homepage": "https://oneplugai.com/equipe-marketing/",
+  "repository": "https://github.com/oneplugai/equipe-marketing",
+  "license": "MIT",
+  "keywords": [
+    "marketing",
+    "claude",
+    "skills",
+    "contenu",
+    "meta ads",
+    "google ads",
+    "growth"
+  ]
+}

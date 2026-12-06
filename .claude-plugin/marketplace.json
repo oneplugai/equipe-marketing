@@ -1,0 +1,16 @@
+{
+  "name": "oneplugai-marketing",
+  "owner": {
+    "name": "OnePlugAI"
+  },
+  "metadata": {
+    "description": "Les systèmes Claude gratuits d'OnePlugAI."
+  },
+  "plugins": [
+    {
+      "name": "equipe-marketing",
+      "source": ".",
+      "description": "Ton équipe marketing dans Claude : 11 skills en français, un QG qui connaît ton business. Claude prépare, tu publies."
+    }
+  ]
+}
